@@ -1,0 +1,7 @@
+button{
+    border-left: 10px groove purple;
+    border-right: 5px dotted blue;
+    border-top: 3px solid red;
+    border-bottom: 10px double green;
+    padding: 10px 10px;
+}

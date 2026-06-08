@@ -1,0 +1,12 @@
+button {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    background-color: rgb(233, 229, 229);
+    border:2px solid black;
+    border-radius: 5px;
+}
+button:active {
+    background-color: red;
+    color: white;
+}
