@@ -1,0 +1,119 @@
+.fadein {
+  width: 300px;
+  height: 100px;
+  text-decoration: none;
+  background-color: darkgray;
+  color: white;
+  font-size: 70px;
+  text-align: center;
+  border: 1px solid darkgray;
+  padding: 70px 50px;
+  margin: 50px;
+}
+
+.fadein:hover {
+background-color: rgb(69, 68, 68);
+}
+
+.changecolor {
+  width: 300px;
+  height: 100px;
+  text-decoration: none;
+  background-color: darkgray;
+  color: white;
+  font-size: 50px;
+  text-align: center;
+  padding: 70px 50px;
+  margin: 50px;
+}
+
+.changecolor:hover {
+background-color: rgb(30, 146, 223);
+}
+
+.grow {
+  width: 300px;
+  height: 100px;
+  text-decoration: none;
+  background-color: rgb(77, 75, 75);
+  color: white;
+  font-size: 70px;
+  text-align: center;
+  border: 1px solid darkgray;
+  padding: 70px 50px;
+  margin: 50px;
+}
+
+.grow:hover {
+transform: scale(1.2);
+}
+
+.shrink {
+  width: 300px;
+  height: 100px;
+  text-decoration: none;
+  background-color: rgb(77, 75, 75);
+  color: white;
+  font-size: 70px;
+  text-align: center;
+  border: 1px solid darkgray;
+  padding: 70px 50px;
+  margin: 50px;
+}
+
+.shrink:hover {
+transform: scale(0.8);
+}
+
+.rotate {
+  width: 300px;
+  height: 100px;
+  text-decoration: none;
+  background-color: rgb(77, 75, 75);
+  color: white;
+  font-size: 70px;
+  text-align: center;
+  border: 1px solid darkgray;
+  padding: 70px 50px;
+  margin: 50px;
+}
+
+.rotate:hover {
+transform: rotate(-45deg);
+}
+
+.squaretocircle {
+  width: 300px;
+  height: 100px;
+  text-decoration: none;
+  background-color: rgb(77, 75, 75);
+  color: white;
+  font-size: 70px;
+  text-align: center;
+  border: 1px solid darkgray;
+  padding: 70px 50px;
+  margin: 50px;
+}
+
+.squaretocircle:hover {
+border-radius: 50%;
+transition: border-radius 1s;
+}
+
+.insertborder {
+  width: 300px;
+  height: 100px;
+  text-decoration: none;
+  background-color: rgb(77, 75, 75);
+  color: white;
+  font-size: 50px;
+  text-align: center;
+  border: 1px solid darkgray;
+  padding: 20px 20px;
+  margin: 50px;
+}
+
+.insertborder:hover {
+box-shadow: 0 0 0 20px rgb(52, 120, 222);
+transform: scale(0.8);
+}
